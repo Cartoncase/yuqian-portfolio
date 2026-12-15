@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+  <title id="t">Clinical Record Assistant workflow</title><desc id="d">Four stages: case materials, fact list, draft, verification.</desc>
+  <rect width="800" height="450" rx="24" fill="#101b2c"/>
+  <text x="42" y="92" fill="#edf2fb" font-family="Arial,sans-serif" font-size="32" font-weight="700">Clinical Record Assistant</text>
+  <text x="42" y="130" fill="#adbede" font-family="Arial,sans-serif" font-size="18">Case materials → facts → draft → verification</text>
+  <g font-family="Arial,sans-serif" font-size="17" text-anchor="middle"><rect x="40" y="206" width="160" height="104" rx="16" fill="#253751"/><text x="120" y="266" fill="#fff">CASE MATERIALS</text><rect x="228" y="206" width="160" height="104" rx="16" fill="#253751"/><text x="308" y="266" fill="#fff">FACT LIST</text><rect x="416" y="206" width="160" height="104" rx="16" fill="#253751"/><text x="496" y="266" fill="#fff">DRAFT</text><rect x="604" y="206" width="160" height="104" rx="16" fill="#8393e9"/><text x="684" y="266" fill="#101b2c">VERIFY</text></g>
+  <path d="M205 258h18m170 0h18m170 0h18" stroke="#9cafff" stroke-width="4"/>
+  <text x="42" y="380" fill="#92a7c9" font-family="Arial,sans-serif" font-size="17">Competition prototype · Drafts require human review</text>
+</svg>
